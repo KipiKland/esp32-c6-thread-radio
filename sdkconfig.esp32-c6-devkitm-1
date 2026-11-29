@@ -3660,8 +3660,14 @@ CONFIG_OPENTHREAD_LOG_LEVEL=0
 #
 # Thread Extensioned Features
 #
-# default:
-# CONFIG_OPENTHREAD_HEADER_CUSTOM is not set
+CONFIG_OPENTHREAD_HEADER_CUSTOM=y
+
+#
+# OpenThread Custom Header Config
+#
+CONFIG_OPENTHREAD_CUSTOM_HEADER_PATH="include"
+CONFIG_OPENTHREAD_CUSTOM_HEADER_FILE_NAME="esp_ot_custom_config.h"
+# end of OpenThread Custom Header Config
 # end of Thread Extensioned Features
 
 #
